@@ -1,0 +1,33 @@
+﻿# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Build output
+dist/
+dist-ssr/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+*.py[cod]
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Terraform state and secrets
+*.tfstate
+*.tfstate.*
+*.tfvars
